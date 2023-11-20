@@ -1,4 +1,4 @@
-# Group 1 - Sprint Zero meeting : 09.11.2023 MALLI VAIN
+# Group 1 - Sprint x meeting : xx.xx.2023 MALLI VAIN
 ## Agenda
 
 ### Asia 1
