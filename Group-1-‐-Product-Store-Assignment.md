@@ -22,11 +22,11 @@ Project management kanban:
 Combined tools of project meetings:
  * Doodle (https://doodle.com/)
  * Microsoft Teams (https://www.microsoft.com/en-us/microsoft-teams/)
- * https://www.figma.com/file/kzVKEyquUUBIOqUcniBNCf/Scrummaus-kokoukset
+ * Figjam (https://www.figma.com/file/kzVKEyquUUBIOqUcniBNCf/Scrummaus-kokoukset)
 
 Design file on figma:
 
- * https://www.figma.com/file/f3qyHvQXBrswdckkz2vwXE/Product-Store-design-file-Group-1
+ * Figma (https://www.figma.com/file/f3qyHvQXBrswdckkz2vwXE/Product-Store-design-file-Group-1)
 
 ## Backend
 
