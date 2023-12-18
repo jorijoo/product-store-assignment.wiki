@@ -20,8 +20,8 @@ Project management kanban:
  * https://app.hacknplan.com/p/194486
 
 Combined tools of project meetings:
- * Doodle
- * Microsoft Teams
+ * Doodle (https://doodle.com/)
+ * Microsoft Teams (https://www.microsoft.com/en-us/microsoft-teams/)
  * https://www.figma.com/file/kzVKEyquUUBIOqUcniBNCf/Scrummaus-kokoukset
 
 Design file on figma:
