@@ -1,9 +1,13 @@
 ## OAMK Business Information Systems assignment
 # Product Store Group 1 links
 
-We created a a web shop of oddities for this assignment. Backend was provided by @repenaattori, but it was forked and modified to suit our needs.
+We created a a web shop of oddities for this assignment. 
 
- * [Website is published](https://jorijoo.kapsi.fi/)
+ * [Website is published here:](https://jorijoo.kapsi.fi/) https://jorijoo.kapsi.fi/
+
+### Backend
+
+ * https://github.com/jorijoo/product-store-assignment-backend
 
 ### Graphics and design
 
