@@ -12,12 +12,16 @@ At the time of returning the assignment the web shop was published:
 Project github:
  * https://github.com/jorijoo/product-store-assignment/
 
-Project management kanban (requires login and permissions):
+Project management kanban:
  * https://app.hacknplan.com/p/194486
 
 Combined tools of project meetings:
  * Microsoft Teams
- * Figjam
+ * https://www.figma.com/file/kzVKEyquUUBIOqUcniBNCf/Scrummaus-kokoukset
+
+Design file on figma:
+
+ * https://www.figma.com/file/f3qyHvQXBrswdckkz2vwXE/Product-Store-design-file-Group-1
 
 ## Backend
 
