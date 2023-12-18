@@ -1,1 +1,2 @@
-Welcome to the product-store-assignment wiki!
+## OAMK Business Information Systems assignment
+# Product Store
