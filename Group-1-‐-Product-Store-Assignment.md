@@ -3,10 +3,12 @@
 
 We created a a web shop of oddities for this assignment. 
 
- * At the time of returning of the assignment the web shop was published: https://jorijoo.kapsi.fi/
+At the time of returning of the assignment the web shop was published: 
+ * https://jorijoo.kapsi.fi/
 
 ### Backend
 
+Backend was create by @repenaattori and then modified by the team in the fork:
  * https://github.com/jorijoo/product-store-assignment-backend
 
 ### Graphics and design
