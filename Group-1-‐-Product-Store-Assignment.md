@@ -1,5 +1,4 @@
-## OAMK Business Information Systems assignment
-# PRODUCT STORE
+# OAMK Business Information Systems assignment
 
 ## General
 
