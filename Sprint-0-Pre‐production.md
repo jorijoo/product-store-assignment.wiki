@@ -1,1 +1,1 @@
-https://github.com/jorijoo/product-store-assignment/blob/196-move-documentation/assets/sprint-0-planning.jpg
+!(https://github.com/jorijoo/product-store-assignment/blob/196-move-documentation/assets/sprint-0-planning.jpg)
