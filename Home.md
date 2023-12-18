@@ -27,6 +27,7 @@ Combined tools of project meetings:
 Design file on figma:
 
  * Figma (https://www.figma.com/file/f3qyHvQXBrswdckkz2vwXE/Product-Store-design-file-Group-1)
+ * Unrestricted collection (https://github.com/jorijoo/product-store-assignment/wiki/Design:-UI)
 
 ## Backend
 
