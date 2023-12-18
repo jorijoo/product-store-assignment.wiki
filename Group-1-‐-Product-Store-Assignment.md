@@ -3,7 +3,7 @@
 
 We created a a web shop of oddities for this assignment. Backend was provided by @repenaattori, but it was forked and modified to suit our needs.
 
- - [Website is published](https://jorijoo.kapsi.fi/)
+ * [Website is published](https://jorijoo.kapsi.fi/)
 
 ### Graphics and design
 
