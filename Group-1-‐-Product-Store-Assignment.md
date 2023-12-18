@@ -9,6 +9,8 @@ We created a a web shop of oddities for this assignment.
 At the time of returning the assignment the web shop was published: 
  * https://jorijoo.kapsi.fi/
 
+ * Thanks to Kapsi Ry for support and running our web services
+
 Project github:
  * https://github.com/jorijoo/product-store-assignment/
 
