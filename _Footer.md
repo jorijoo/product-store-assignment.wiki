@@ -1,1 +1,1 @@
-Copyright 2023 Group 1
+Copyright 2023 OAMK TIK23KM Verkkopalveluprojekti Group 1
