@@ -3,7 +3,7 @@
 
 We created a a web shop of oddities for this assignment. 
 
- * [Website is published here:](https://jorijoo.kapsi.fi/) https://jorijoo.kapsi.fi/
+ * At the time of returning of the assignment the web shop was published: https://jorijoo.kapsi.fi/
 
 ### Backend
 
