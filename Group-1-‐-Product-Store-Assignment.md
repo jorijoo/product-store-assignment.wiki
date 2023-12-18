@@ -12,6 +12,8 @@ At the time of returning the assignment the web shop was published:
 Project github:
  * https://github.com/jorijoo/product-store-assignment/
 
+## Restricted links
+
 Project management kanban:
  * https://app.hacknplan.com/p/194486
 
