@@ -30,7 +30,7 @@ Design file on figma:
 
 ## Backend
 
-Backend was create by @repenaattori and then modified by the team in the fork:
+Backend was created by [@repenaattori](https://github.com/repenaattori/verkkokauppa_backend) and then modified by the team in the fork:
  * https://github.com/jorijoo/product-store-assignment-backend
 
 ## Art
